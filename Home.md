@@ -1,5 +1,3 @@
-# Welcome to the Ogbwlib wiki! 
- 
 Ogbwlib is a library I made to make programming dsPIC easier for me. Its goal is to give an easier to use and higher-level interface for most dsPIC modules, compared to the direct programming using registers. It is not really high-level either because I wouldn't know how to make this without altering performances too much. 
  
 Most of the time, functionality offered by my library will restrict the functionalities offered by the real module. This is because I mostly aim for basic usage, and some functionalities seemed really advanced to me. However Ogbwlib does not make any assumptions on how it will be used (of course, I may be biased, but at least I tried). 
